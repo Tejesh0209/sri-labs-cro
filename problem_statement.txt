@@ -1,0 +1,347 @@
+INSTRUCTIONS FOR CLAUDE CODE:
+
+Set up this project for an AI Implementation assessment. Create the following files:
+1. CLAUDE.md (in project root)
+2. .agents/product-marketing-context.md
+
+Then execute Tasks 1-5 in order, saving each output to the /outputs folder.
+
+====================================================================
+ASSESSMENT OVERVIEW
+====================================================================
+
+Role: AI Implementation, Tech & Software Developer at SRI Labs / Cyber Power Tools
+Time Limit: 24 hours
+Evaluator: CTO
+
+What the CTO wants:
+- Install the marketing agent skills pack from github.com/coreyhaines31/marketingskills
+- Run CRO analysis on two SRI Labs pages
+- Propose specific A/B tests (not just audits)
+- At least one test per page must be PURELY copy-focused (only words change)
+- Produce copy-heavy rewrite variants
+- Run SEO audit on cyberpowertools.com for keyword "cyber tools"
+- Submit results with a Loom video walkthrough
+- CTO said "wow me"
+
+Skills to install: npx skills add coreyhaines31/marketingskills
+Skills to use: page-cro, copywriting, ab-test-setup, seo-audit
+
+====================================================================
+PRODUCT CONTEXT — SRI LABS DRYQ
+====================================================================
+
+Company: SRI Labs (Skin Research Institute)
+Type: DTC e-commerce, beauty/hair tools, Shopify store
+Fulfillment: Amazon (free shipping)
+Trust: BBB-accredited, USA-based
+Other products: StyleQ Flat Iron, CurlQ Curling Iron, KeeWee Shampoo, RenewGlow Supplements
+
+Product: SRI DryQ Smart Hair Dryer
+Price: $219.99 (sale price, was $299.99, save $80)
+Category: Premium smart hair dryer
+Specs: 100,000 RPM, 1300W, 11.8 ounces, 79 decibels, 9ft cord, dual voltage, foldable
+Rating: 4.8 stars
+
+Technologies and their CUSTOMER BENEFITS:
+- Infrared Light Therapy → Faster drying, healthier/thicker hair, less damage, promotes hair growth
+- Ionic Technology → Frizz-free, smooth, shiny hair
+- Intelligent Heat Control → No heat damage, protects hair health automatically
+- Memory Function → Saves your last setting, go right back to what works
+- Magnetic Attachments → Easy snap-on/off while styling
+
+Target Audience:
+- Women aged 35-65, financially well-off
+- Traffic: Meta/Facebook and Instagram ads with UGC video creatives
+- Care about hair health, may have thinning/aging hair concerns
+- Willing to invest in quality
+- NOT tech-savvy — care about results, not specs
+- Trust social proof and science-backed claims
+
+Customer Language (from actual reviews — USE THESE EXACT WORDS):
+- "lightweight but powerful"
+- "my hair looks like I just came from the salon"
+- "less breakage"
+- "soft, smooth and shiny"
+- "love how lightweight it is"
+- "the red light therapy has drastically improved the condition of my scalp and hair"
+- "salon results every time"
+- "even my husband commented how nice my hair looked"
+- "I wish I bought it sooner"
+- "say goodbye to dry, frizz, damaged hair"
+- "tender loving care it deserves"
+- "the best I have ever had"
+- "the frizz is gone"
+- "red light has changed everything with my hair"
+- "it is the best blow dryer I've used on the market"
+- "every time you're drying your hair, you're actually feeding your hair"
+
+Pain Points:
+1. Heat damage from current dryer — hair is dry, frizzy, damaged
+2. Heavy bulky dryers that hurt arm/shoulder
+3. Noisy dryers that wake up family
+4. Thinning hair / hair health concerns as they age
+5. Want salon-quality results at home
+6. Too much time drying/styling
+7. Current dryer doesn't work for their hair type
+8. Scalp issues — thinning, inflammation
+
+Objections:
+1. "$220 is a lot when I can get a dryer for $30" → needs value justification
+2. "Will it work for MY hair type?" → works for all types, thin, thick, curly, fine
+3. "Is this a real company?" → BBB accredited, USA-based, Stanford-trained engineers
+4. "What if I don't like it?" → 99-day money-back guarantee
+5. "Will it last?" → 18-month warranty
+6. "Red light sounds gimmicky" → Stanford Medicine research, clinical studies, third-party testing
+7. "Why not Dyson?" → half the price, plus red light therapy Dyson doesn't have
+8. "Can I travel with it?" → foldable, dual voltage, 11.8oz
+
+Competitors:
+- Dyson Supersonic ($400+) → DryQ is half the price plus has red light therapy
+- Drugstore dryers ($20-50) → DryQ has red light, ionic, heat control, much lighter
+- Other premium dryers ($100-300) → DryQ is the only one combining ALL technologies
+
+Trust Assets:
+- 4.8 star rating
+- BBB accreditation
+- 99-day money-back guarantee
+- 18-month warranty
+- Fulfilled by Amazon, free shipping
+- Stanford-trained engineers
+- Stanford Medicine and Journal of American Academy of Dermatology studies
+- Independent third-party research
+- Celebrity stylist endorsements (20+ years experience)
+- Real customer reviews with specific results
+- USA-based company
+
+Brand Voice: Warm, friendly, trustworthy. Speaks to women like a knowledgeable friend. Confident but not pushy. Uses "you/your" language. Avoids jargon. Can reference science but keeps it accessible.
+
+Conversion Funnel: Meta UGC ad → FB Prelander → Product Detail Page → Add to Cart → Checkout → Purchase
+
+====================================================================
+PAGE 1: FB PRELANDER
+====================================================================
+
+URL: https://srilabs.com/pages/sri-dryq-fb-prelander
+Type: Facebook ad prelander / landing page
+Conversion Goal: DryQ purchase ($219.99)
+Traffic: 100% Meta/FB and Instagram ads with UGC video creatives
+Audience arriving: Women 35-65 who just watched a UGC video about red light therapy in DryQ
+
+Current copy on the prelander (from CTO screen recording):
+- "Join thousands of women elevating their hairstyle routine"
+- "Over 100 sold"
+- "Are you ready for thicker, healthier hair?"
+- "65% off during your first customer sale"
+- "Infrared light therapy stimulates healthier thicker hair"
+- "Shop with confidence"
+
+IMPORTANT: This page contains a UGC video that AI cannot watch. Full video context provided below.
+
+====================================================================
+UGC VIDEO TRANSCRIPT AND CONTEXT
+====================================================================
+
+Video Description:
+Produced-style UGC video featuring multiple speakers discussing red light therapy benefits in the DryQ. Builds credibility through science, professional endorsements, and real user testimonials.
+
+Who Appears in the Video:
+- Host/narrator woman (38-45) explaining red light therapy science
+- Celebrity hair stylists (men and women, 28-35) demonstrating and endorsing DryQ
+- Consumer "Sarah" (35-45) giving testimonial about results
+- SRI spokesperson "Wellesley" explaining product development
+
+Full Transcript:
+
+Red light therapy, it seems like everybody is talking about the benefits. In a world chasing the next beauty breakthrough, red light therapy is making waves. Today we are taking a closer look at SRI Dry Q to see if their medical grade red light really promotes healthier, stronger hair or is it just hype?
+
+Red light therapy, also called photobiomodulation, is exploding in popularity. Studies from Stanford Medicine and the Journal of American Academy of Dermatology show it may help with smoother, younger-looking skin, better collagen, reduced inflammation, muscle recovery, and yes, even improved hair growth. It's no wonder celebrities like Kim Kardashian, Jessica Alba, Salma Hayek appear on the lists of red light devotees.
+
+The clinical studies have shown that the red wavelengths of light, which are anywhere from 620 to about 700 nanometers, can have these beneficial effects on hair growth. It's actually the mitochondria, which is like the engine or the battery of our cells. And we know that light, particularly in the red and near-infrared, actually will stimulate the production of ATP through cytochrome C oxidase.
+
+So why does it matter? The reason that red light and the ATP and the mitochondria matter is because the dermal papillae, which are the cells that actually send signals to the stem cells to increase their antigen or growth phase that actually cause the hair to thicken, and that also reduce the inflammation. All of that process happens through red light.
+
+Celebrity stylists are among the first to test the technology. "It is the best blow dryer that I've used on the market. I've been doing hair a lot longer than I wanna say, almost 20 years now. It really gives you that sleek, smooth result every single time."
+
+"Christina, when you first heard there was red light built into a hair tool, what was your honest reaction?" "Honestly, I was shocked. I've heard about it on skincare, but not hair."
+
+"And when you decided you were going to give it a try, what was going through your mind as you used it on her for the first time?" "At first, I wasn't sure what to expect, but I ended up loving it."
+
+"What did you love about it?" "It made the hair so much less frizzy, healthier. I found less breakage, and it made the hair so shiny."
+
+"And you're of course talking about her beautiful hair. Are you seeing this consistently on all of your clients?" "Consistently on everybody. Thin hair, thick hair. Yeah, it's been great."
+
+"Sarah, your hair is gorgeous. I cannot believe you claim it used to be thin and fragile." "Yes, red light has like changed everything with my hair lately. I feel I'm not a scientist, but I totally feel like it's just softer, less frizzy. Just shinier altogether, better. I'm obsessed."
+
+"What do you think about red light being worked into a hair tool?" "That seems amazing. Yeah, that's genius. Genius for all things hair."
+
+"How long do you think it took to really notice these great results?" "I would say immediately, with the frizz and the smooth healing, like split ends, that you know that takes time in general, but you can just tell a difference right away with the smooth. Just like I said, the frizz, the frizz is gone."
+
+One of my favorite parts of the SRI dry queue is how she folds. Look at that. I can actually travel with my hairdryer. And the attachments are super easy to work with.
+
+"Wellesley, why put red light in a hair dryer?" "Well, it's a good question. Our engineers are actually Stanford-trained engineers. And they had one goal in mind when creating the Dry Q, and that was to promote healthier hair while styling. And so every time you're drying your hair, you're actually feeding your hair."
+
+"What are the results?" "And so, besides getting customer feedback and stylist feedback, the brand also hired an independent third-party firm, and the results have been extremely promising."
+
+"Red Light Therapy has been around for a while. As we all know, for our skin, we do the treatments. And why not put it in a product that we're going to use every day when we blow out our hair to not only protect our hair, but with our scalp. We hear all day long about people having issues of thinning, you know, medical issues and things, and why not double duty?"
+
+The research around red light therapy is increasingly clear. When used consistently, it can promote collagen, cell repair, and healthier hair growth. So the idea of putting it in a hair dryer may not be as futuristic as it sounds. To learn more about SRI Dry Q, head to srilabs.com.
+
+Key Video Takeaways for Copy:
+- Science credibility: Stanford Medicine, JAAD studies, photobiomodulation research
+- Stanford-trained engineers built the product
+- Independent third-party testing with promising results
+- Celebrity stylists with 20+ years experience endorse it
+- Works on ALL hair types (thin, thick, consistently)
+- Immediate frizz reduction, longer-term health improvement
+- Travel-friendly (folds, lightweight)
+- "Feeding your hair" while drying — double duty concept
+- Emotional tone: professional, warm, credible, not salesy
+
+====================================================================
+PAGE 2: PRODUCT DETAIL PAGE (PDP)
+====================================================================
+
+URL: https://srilabs.com/products/sri-dryq/
+Type: Product Detail Page on Shopify
+Conversion Goal: DryQ purchase ($219.99)
+Traffic: ALL traffic ends up here — FB ads, organic, direct, email, referrals
+Key Challenge: Justifying $220 when visitors can buy a $30 dryer
+
+Current copy on the PDP:
+- Headline: "Light. Powerful. Smart."
+- Subheadline: "Say Hello to a Healthier Styling Option for Your Hair"
+- Price: $219.99 (was $299.99) "HOLIDAY SALE" save $80
+- CTA: "Add to Cart" (Shopify default)
+- Features listed with technical language:
+  - Infrared Light Therapy: "Infrared light can help stimulate follicles for hair growth while drying much faster"
+  - Ionic Technology: "DryQ's ionic technology provides a blast of negative ions that support a smooth, frizz-free finish"
+  - Intelligent Heat Control: "This smart hairdryer controls excessive heat to help protect your hair from damage"
+  - Quiet/Lightweight/Foldable: "at only 79 sound decibels, it is less likely to wake up your significant other"
+- Testimonial: "The SRI DryQ is my go-to blow dryer now and I love how lightweight, but powerful it is — a perfect combination as a stylist. And the folding feature is a nice touch for counter space."
+- FAQ section: wattage (1300W), dual voltage, heat control, memory function, cord length (9ft), hair types, company info, refund policy (99 days), warranty (18 months)
+- Trust: BBB accredited, free shipping, fulfilled by Amazon, 99-day guarantee, 18-month warranty, USA-based
+
+====================================================================
+TASK 1: CRO AUDIT + A/B TESTS — FB PRELANDER
+====================================================================
+
+Analyze https://srilabs.com/pages/sri-dryq-fb-prelander using the page-cro skill.
+
+Score all 7 CRO dimensions out of 10 with specific evidence from the page:
+1. Value Proposition Clarity
+2. Headline Effectiveness
+3. CTA Placement & Copy
+4. Visual Hierarchy & Scannability
+5. Trust Signals & Social Proof
+6. Objection Handling
+7. Friction Points
+
+Then provide 4 A/B test proposals. Each must include:
+- Test name
+- Hypothesis: "If we [change], then [metric] will [improve] because [reason]"
+- Control: current version (quote actual copy)
+- Variant: proposed version (write actual new copy)
+- Primary metric
+- Expected lift range with reasoning
+- Priority 1-5
+
+AT LEAST ONE TEST MUST BE PURELY A COPY TEST (same layout/images/video, only words change).
+
+Account for the UGC video context when making recommendations.
+
+Save output to: outputs/01-cro-audit-prelander.md
+
+====================================================================
+TASK 2: CRO AUDIT + A/B TESTS — PDP
+====================================================================
+
+Analyze https://srilabs.com/products/sri-dryq/ using the page-cro skill.
+
+Score all 7 CRO dimensions out of 10 with evidence.
+
+Provide 4 A/B test proposals with hypothesis, control (actual current copy), variant (new copy), metric, expected lift, priority.
+
+AT LEAST ONE MUST BE PURELY A COPY TEST.
+
+Save output to: outputs/02-cro-audit-pdp.md
+
+====================================================================
+TASK 3: COPY-HEAVY REWRITE — FB PRELANDER
+====================================================================
+
+Write a COMPLETE copy rewrite for the FB prelander. This is the pure copy A/B test variant — only words change, layout/images/video stay the same.
+
+Target: Women 35-65 who just watched the UGC video about red light therapy.
+Use actual customer language from reviews.
+Every line must be benefit-driven.
+Headline must match emotional context of the video they just watched.
+Address price objection.
+Include risk reversal prominently.
+
+Write section by section:
+1. Pre-headline / social proof line
+2. Main headline (3 options with rationale)
+3. Subheadline
+4. Supporting body copy
+5. Benefit bullets (3-4 max, customer language)
+6. Trust/guarantee line
+7. CTA button text (2 options, NOT "Add to Cart" or "Shop Now")
+8. Below-CTA reassurance line
+
+Grade each section 1-10 for clarity, persuasiveness, audience fit, specificity, emotional impact. Rewrite anything below 8.
+
+Save output to: outputs/03-copy-rewrite-prelander.md
+
+====================================================================
+TASK 4: COPY-HEAVY REWRITE — PDP
+====================================================================
+
+Write a COMPLETE copy rewrite for the PDP. Pure copy test variant.
+
+Must work for ALL traffic types.
+Translate every spec to a benefit.
+Justify the $220 price vs $30 dryers and $400 Dyson.
+Make guarantee and warranty highly visible.
+
+Write:
+1. Main headline (3 options)
+2. Subheadline
+3. Price justification line
+4. Feature-to-benefit descriptions (all technologies)
+5. Social proof section
+6. "Why DryQ?" comparison section
+7. FAQ rewrites in customer-friendly language
+8. CTA text (2 options)
+9. Below-CTA reassurance
+
+Grade each section 1-10. Rewrite anything below 8.
+
+Save output to: outputs/04-copy-rewrite-pdp.md
+
+====================================================================
+TASK 5: SEO AUDIT — CYBER POWER TOOLS
+====================================================================
+
+Audit https://cyberpowertools.com/ with focus on ranking for "cyber tools".
+
+Provide:
+1. Executive Summary — top 5 issues
+2. Technical SEO — crawlability, speed, mobile, HTTPS, sitemap, robots.txt
+3. On-Page SEO for "cyber tools" — title, meta, H1, headings, content, keyword usage
+4. Content Assessment — enough to rank? what's missing?
+5. Competitor Analysis — who ranks for "cyber tools" now and why?
+6. Specific Fixes — before/after examples for titles, metas, headings
+7. Prioritized Action Plan — critical → high-impact → quick wins → long-term
+
+Save output to: outputs/05-seo-audit-cyberpowertools.md
+
+====================================================================
+AFTER ALL TASKS: COMPILE FINAL REPORT
+====================================================================
+
+Create outputs/00-executive-summary.md with:
+- Brief overview of all findings
+- Top 5 highest-impact recommendations across all pages
+- Priority order for implementation
+- Projected impact ranges with industry benchmark citations
